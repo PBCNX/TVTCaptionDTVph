@@ -1,0 +1,8 @@
+x64/
+tests/bin/
+tests/obj/
+.vs/
+*.user
+*.pdb
+*.ilk
+*.obj
